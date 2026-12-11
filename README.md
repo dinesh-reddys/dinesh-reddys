@@ -5,13 +5,6 @@
 <p align="center">Robotics Simulation &amp; RL Environment Engineer &middot; IIT Kharagpur</p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/MuJoCo%20Environments-20%2B-1F3A5F?style=for-the-badge" alt="20+ MuJoCo environments"/>
-<img src="https://img.shields.io/badge/Contributors%20Led-300-2E5C8A?style=for-the-badge" alt="300 contributors led"/>
-<img src="https://img.shields.io/badge/Oracle%20vs%20Top%20AI-1.000%20vs%200.10%E2%80%930.40-0A66C2?style=for-the-badge" alt="Oracle 1.000 vs top AI 0.10-0.40"/>
-<img src="https://img.shields.io/badge/18--DOF%20Hexapod-Gold%20Medal-B8860B?style=for-the-badge" alt="Gold Medal, 18-DOF hexapod"/>
-</p>
-
-<p align="center">
 <a href="https://www.linkedin.com/in/dinesh-reddy-somavarapu/"><img src="https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
 </p>
 
